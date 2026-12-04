@@ -11,6 +11,3 @@ minimumReleaseAge: 360
 # lockfile, and single-document readers (the GitHub dependency graph) stop
 # parsing it. see: pnpm/pnpm#13805
 pmOnFail: ignore
-
-allowBuilds:
-  esbuild: true
