@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-MISE_VERSION="${MISE_VERSION:-v2026.11.14}"
+MISE_VERSION="${MISE_VERSION:-v2026.12.3}"
 MISE_EXPECTED_VERSION="${MISE_VERSION#v}"
 # Why: the release tag and the asset name start with `v`, and a caller can pass the bare version.
 MISE_VERSION="v${MISE_EXPECTED_VERSION}"
