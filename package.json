@@ -50,16 +50,16 @@
     "@types/mdast": "4.0.4"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
+    "@changesets/changelog-github": "2.0.1",
+    "@changesets/cli": "3.1.0",
     "@mdx-js/mdx": "3.1.1",
     "@total-typescript/ts-reset": "0.6.1",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "mdast-util-mdx-jsx": "3.2.2",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
-    "tsdown": "0.23.7",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
@@ -75,5 +75,5 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
