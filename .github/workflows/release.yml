@@ -31,7 +31,7 @@ jobs:
         with:
           run_install: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: ".nvmrc"
           # Why no cache: npm says never to use a cache in a release build. A poisoned cache would
@@ -50,7 +50,7 @@ jobs:
       # makes a failed OIDC exchange fall back to it, and npm then reports a 404.
       - name: Create Release Pull Request or Publish to npm
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           # Why the input, not a GITHUB_TOKEN env var: action v2 reads only the
           # input, and the env var would silently fall back to the default token.
